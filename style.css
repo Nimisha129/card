@@ -1,0 +1,15 @@
+ body{
+    margin-top: 20px;
+    font-family: 'Courier New', Courier, monospace;
+ }
+.avatar{
+        width: 150px;
+}
+ .card{
+    width: 400px;
+    padding: 20px;
+    margin: 0 auto;
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+ }
